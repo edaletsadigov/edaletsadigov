@@ -1,9 +1,9 @@
-## Profile snapshot
+## Profile
 
 <div align="center">
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=edaletsadigov&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov hero visual" />
+  <img src="https://www.gitskins.com/api/section/hero?username=edaletsadigov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov hero visual" />
 </p>
 
 <p><b>Frontend or full-stack engineer</b></p>
@@ -12,37 +12,58 @@
 
 ## About
 
-> I like data, clean visuals, and anything that brings clarity to complex systems. If an analysis doesn't feel completely intuitive, it means it's not done yet
+<details open>
+<summary><b>profile.manifest</b></summary>
 
-- 📍 Based in **Azerbaijan, Baku**
-- 👥 **7** followers · **12** following
+```yaml
+name: Edalet Sadigov
+focus: public experiments
+languages: [Jupyter Notebook, HTML, Python, TSQL, PLSQL]
+repositories: 24
+```
 
-*Small, useful work over vague claims.*
+</details>
 
-## Core toolkit
+## Stack
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=edaletsadigov&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov stack visual" />
-</p>
-
-## Selected work
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=edaletsadigov&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov projects visual" />
-</p>
-
-## Let’s connect
+<p><code>edaletsadigov@github:~$ toolbox --list</code></p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=edaletsadigov&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov social visual" />
+  <img src="https://www.gitskins.com/api/section/stack?username=edaletsadigov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov stack visual" />
 </p>
 
-<a href="https://github.com/edaletsadigov">GitHub</a>
+## Signals
+
+<table>
+<tr><td align="center"><b>24</b><br/><sub>repos</sub></td><td align="center"><b>35</b><br/><sub>stars</sub></td><td align="center"><b>629</b><br/><sub>contributions</sub></td></tr>
+</table>
+
+## Projects
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=edaletsadigov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov projects visual" />
+</p>
+
+## Highlights
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=edaletsadigov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov highlights visual" />
+</p>
+
+<p><b>Edalet Sadigov</b> is shipping 24 public projects with 35 stars of proof.</p>
 
 ## Activity
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=edaletsadigov&theme=satan" alt="edaletsadigov contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=edaletsadigov&theme=neon" alt="edaletsadigov contribution activity" />
 </p>
 
-<p align="center"><sub>Edalet Sadigov · <a href="https://www.gitskins.com/readme-generator?template=community-recruiter-ready-danv">Recruiter-ready</a> template by <a href="https://www.gitskins.com/creators/itzz-shantanu">@itzz-shantanu</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+## Contact
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=edaletsadigov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F273653456%3Fu%3D6ee262e5713e09fa385321bbf183e18f7d69aabd%26v%3D4" alt="edaletsadigov social visual" />
+</p>
+
+<a href="https://github.com/edaletsadigov">GitHub</a>
+
+<p align="center"><sub>Edalet Sadigov · <a href="https://www.gitskins.com/readme-generator?template=community-neon-shift-ox1c">neon Shift</a> template by <a href="https://www.gitskins.com/creators/codely-ds">@codely-ds</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
